@@ -2,8 +2,8 @@
 
 **Question:** Do momentum-based sector selection and a cash filter improve risk-adjusted returns after trading costs?
 
-Group project for AD49F at Boğaziçi University (Group 8: [names]).
-**My contribution:** [e.g. data checks, result analysis, presentation]
+Group project for AD49F at Boğaziçi University (Group 8: [Gülce Duman,Emir Erçin,İdil Ertok]).
+**My contribution:** Co-wrote and validated the backtest code, interpreted the results, and presented the findings.
 
 ## What we did
 - Ranked 9 U.S. sector ETFs by 6-month returns, rebalanced monthly
