@@ -2,7 +2,7 @@
 
 **Question:** Do momentum-based sector selection and a cash filter improve risk-adjusted returns after trading costs?
 
-Group project for AD49F at Boğaziçi University (Group 8: [Gülce Duman,Emir Erçin,İdil Ertok]).
+Group project for AD49F at Boğaziçi University (Group 8: Gülce Duman, Emir Erçin, İdil Ertok).
 **My contribution:** Co-wrote and validated the backtest code, interpreted the results, and presented the findings.
 
 ## What we did
